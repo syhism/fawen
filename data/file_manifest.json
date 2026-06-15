@@ -1,0 +1,3054 @@
+[
+  {
+    "stem": "上海市临时占用城市道路管理办法（2016）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市九段沙湿地国家级自然保护区管理办法（2018）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市人民政府关于扩大浦东新区城市管理领域相对集中行政处罚权范围的决定",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市住宅物业管理规定（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市住房租赁条例（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市供水管理条例（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市促进生活垃圾分类减量办法（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市停车场（库）管理办法（2024）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市健全浦东新区生态环境保护制度若干规定（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市公共场所外国文字使用规定（2014）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市公共场所控制吸烟条例（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市公共汽车和电车客运管理条例（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市公园管理条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市公路管理条例（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市共有产权保障住房管理办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市养犬管理条例（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市再生资源回收管理办法（2021）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市农业机械安全管理规定（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市农村公路管理办法（2015）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市农村村民住房建设管理办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市农村集体资产监督管理条例（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市农药管理规定（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市出版物发行管理条例（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市出租汽车管理条例（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市动物防疫条例（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市医疗废物处理环境污染防治规定（2006）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市危险化学品安全管理办法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市历史风貌区和优秀历史建筑保护条例（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市原水引水管渠保护办法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市取水许可和水资源费征收管理实施办法（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市国有土地上房屋征收与补偿实施细则（2025）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市土壤污染防治条例（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市地下空间安全使用管理办法（2016）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市地下空间规划建设条例（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市地名管理条例（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市地质资料管理办法（2012）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市地面沉降防治管理条例（2013）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市城乡规划条例（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市城市生活垃圾收运处置管理办法（2025）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市城市管理综合行政执法条例实施办法（2024）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市城市管理综合行政执法条例（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市城市道路管理条例（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市城镇环境卫生设施设置规定（2010）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市大气污染防治条例（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市实施《中华人民共和国国家通用语言文字法》办法（2005）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市实施《中华人民共和国土地管理法》办法（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市实施《中华人民共和国环境影响评价法》办法（2004）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市小型客运船舶运输管理办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市居住房屋租赁管理办法（2021）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市市容环境卫生管理条例（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市市容环境卫生责任区管理办法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市建筑垃圾处理管理规定（2025）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市建筑市场管理条例（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市建设工程文明施工管理规定（2019）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市户外广告设施管理办法（2025）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市户外招牌设置管理办法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市房地产经纪人管理暂行规定（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市房地产转让办法（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市房屋使用安全管理办法（2024）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市扬尘污染防治管理办法（2004）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市拆除违法建筑若干规定（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市排水与污水处理条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市推进浦东新区实施建筑师负责制若干规定（2024）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市放射性污染防治若干规定（2024）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市文化娱乐市场管理条例（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市新建住宅交付使用许可规定（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市无障碍环境建设与管理办法（2021）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市无障碍环境建设条例（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市查处乱张贴乱涂写乱刻画乱悬挂乱散发规定（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市查处车辆非法客运办法（2014）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市查处车辆非法客运若干规定（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市森林管理规定（2024）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市水域市容环境卫生管理规定（2021）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市水文管理办法（2025）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市水资源管理若干规定（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市水路运输管理条例（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市水闸管理办法（2018）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市河道管理条例（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市活禽交易管理办法（2013）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市流动户外广告设置管理规定（2024）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市测绘管理条例（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市浦东新区促进无驾驶人智能网联汽车创新应用规定（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市浦东新区城市管理领域非现场执法规定（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市浦东新区推进住宅小区治理创新若干规定（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市海塘管理办法（2025）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市液化石油气管理办法（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市深井管理办法（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市渔港和渔业船舶安全管理办法（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市滩涂管理条例（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市燃气器具管理办法（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市燃气管理条例（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市燃气管道设施保护办法（2018）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市环城绿带管理办法（2010）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市环境保护条例（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市生活垃圾管理条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市电梯安全管理办法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市畜禽养殖管理办法（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市石油天然气管道保护办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市碳排放管理试行办法（2013）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市社会生活噪声污染防治办法（2025）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市种子条例（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市空调设备安装使用管理规定（2010）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市管线管理办法（2025）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市绿化条例（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市航道条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市船舶污染防治条例（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市节约用水管理办法（2010）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市货运出租汽车运输管理暂行规定（2016）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市道路交通管理条例（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市道路公共服务设施指示标志管理规定（2016）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市道路和公共场所清扫保洁服务管理办法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市道路运输管理条例（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市野生动物保护条例（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市防汛条例（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市陆家嘴金融贸易中心区综合管理暂行规定（2010）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市集镇和村庄环境卫生管理暂行规定（2012）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市非机动车安全管理条例（2024）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市音像制品管理条例（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市食品安全信息追溯管理办法（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市食品安全条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市餐厨垃圾处理管理办法 （2012）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市餐厨废弃油脂处理管理办法（2025）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市餐饮业大气污染防治办法（2025）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海市饮用水水源保护条例（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市黄浦江苏州河滨水公共空间条例（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海市黄浦江防汛墙保护办法（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "上海港口客运站管理办法（2015）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海港口岸线管理办法（2014）",
+    "ext": ".doc",
+    "has_docx": false,
+    "has_pdf": false,
+    "has_doc": true
+  },
+  {
+    "stem": "上海港口条例（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "上海港船舶污染防治办法（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "不动产登记暂行条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国公路法（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国内河交通安全管理条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国内河海事行政处罚规定（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国内河船舶船员值班规则（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国农业机械化促进法（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国农产品质量安全法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国动物防疫法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国反恐怖主义法（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国噪声污染防治法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国固体废物污染环境防治法（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国国家赔偿法（2012）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国国家通用语言文字法（2000）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国土地管理法实施条例（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国土地管理法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国土壤污染防治法（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国城乡规划法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国城市房地产管理法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国城镇国有土地使用权出让和转让暂行条例（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国大气污染防治法（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国对外国籍船舶管理规则（1979）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国引航员管理办法（2013）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国循环经济促进法（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国抗旱条例（2009）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国放射性污染防治法（2003）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国文物保护法实施条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国文物保护法（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国无线电管理条例（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国无障碍环境建设法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国森林法实施条例（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国森林法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国植物新品种保护条例（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国民事诉讼法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国民法典（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国水上水下作业和活动通航安全管理规定（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国水土保持法实施条例（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国水土保持法（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国水文条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国水污染防治法（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国水法（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国水生野生动物保护实施条例（2013）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国河道管理条例（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国测绘成果管理条例（2006）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国测绘法（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国测量标志保护条例（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国海上交通事故调查处理条例（1990）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国海上交通安全法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国海上海事行政处罚规定（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国海上航行警告和航行通告管理规定（1992）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国海岛保护法（2009）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国海洋环境保护法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国海洋石油勘探开发环境保护管理条例（1983）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国清洁生产促进法（2012）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国渔业法实施细则（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国渔业法（2013）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国渔业港航监督行政处罚规定（2000）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国渔业船员管理办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国渔业船舶检验条例（2003）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国渔港水域交通安全管理条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国港口法（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国港口设施保安规则（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国湿地保护法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国环境保护法（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国环境影响评价法（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国生物安全法（2024）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国畜牧法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国石油天然气管道保护法（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国矿产资源法实施细则（1994）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国矿产资源法（2009）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国种子法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国管辖海域外国人、外国船舶渔业活动管理暂行规定（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国自然保护区条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国航标条例（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国航运公司安全与防污染管理规定（2007）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国航道法（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国航道管理条例实施细则（2009）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国航道管理条例（2008）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国船员培训管理规则（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国船员条例（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国船舶安全监督规则（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国船舶登记条例（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国药品管理法实施条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国药品管理法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国行政处罚法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国行政复议法实施条例（2007）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国行政复议法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国行政强制法（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国行政许可法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国行政诉讼法（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国道路运输条例（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国野生动物保护法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国野生植物保护条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国长江保护法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国防汛条例（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国防治海岸工程建设项目污染损害海洋环境管理条例（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国防治船舶污染内河水域环境管理规定（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国防治陆源污染物污染损害海洋环境管理条例（1990）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国防洪法（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国陆生野生动物保护实施条例（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国食品安全法实施条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "中华人民共和国食品安全法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "乳品质量安全监督管理条例（2008）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "交通运输行政执法程序规定（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "企业环境信息依法披露管理办法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "住宅专项维修资金管理办法（2007）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "住宅室内装饰装修管理办法（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "住房和城乡建设行政处罚程序规定（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "入河排污口监督管理办法（2024）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "公共租赁住房管理办法（2012）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "公路安全保护条例（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "公路超限检测站管理办法（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "关于印发《上海市浦东新区生态环境损害赔偿工作实施细则》的通知",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "关于印发《上海市生态环境损害赔偿工作实施细则》的通知",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "兽药管理条例（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "内河渡口渡船安全管理规定（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "农业机械安全监督管理条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "农业机械维修管理规定（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "农业转基因生物安全管理条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "农产品产地安全管理办法（2006）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "农药管理条例（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "出版管理条例（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "出租汽车驾驶员从业资格管理规定（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "动物检疫管理办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "动物病原微生物菌（毒）种保藏管理办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "动物诊疗机构管理办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "动物防疫条件审查办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "化学品首次进口及有毒化学品进出口环境管理规定（2007）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "医疗废物管理条例（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "医疗废物管理行政处罚办法（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "危险化学品安全管理条例（2013）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "危险废物出口核准管理办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "危险废物经营许可证管理办法（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "危险废物转移管理办法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "危险货物水路运输从业人员考核和从业资格管理规定（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "危险货物道路运输安全管理办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "历史文化名城名镇名村保护条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "取水许可和水资源费征收管理条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "取水许可管理办法（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "古生物化石保护条例实施办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "古生物化石保护条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "商品房屋租赁管理办法（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "商品房销售管理办法（2001）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "固定污染源排污许可分类管理名录（2019年版）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "国内水路运输管理条例（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "国内水路运输管理规定（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "国内水路运输辅助业管理规定（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "国务院关于加强食品等产品安全监督管理的特别规定（2007）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "国有土地上房屋征收与补偿条例（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "土地复垦条例实施办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "土地复垦条例（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "土地调查条例实施办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "土地调查条例（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "地下水管理条例（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "地名管理条例（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "地图审核管理规定（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "地图管理条例（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "地质灾害防治单位资质管理办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "地质灾害防治条例（2003）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "地质环境监测管理办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "地质资料管理条例实施办法（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "地质资料管理条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "城市供水条例（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "城市供水水质管理规定（2007）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "城市公共汽车和电车客运管理规定（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "城市公厕管理办法（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "城市商品房预售管理办法（2004）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "城市市容和环境卫生管理条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "城市建筑垃圾管理规定（2005）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "城市房地产开发经营管理条例（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "城市房屋白蚁防治管理规定（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "城市生活垃圾管理办法（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "城市管理执法办法（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "城市绿化条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "城市节约用水管理规定（1988）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "城市道路管理条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "城镇排水与污水处理条例（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "城镇污水排入排水管网许可管理办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "城镇燃气管理条例（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "基本农田保护条例（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "基础测绘条例（2009）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "大熊猫国内借展管理规定（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "太湖流域管理条例（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "小微型客车租赁经营服务管理办法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "尾矿污染环境防治管理办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "巡游出租汽车经营服务管理规定（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "已购公有住房和经济适用住房上市出售管理暂行办法（1999）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "废弃危险化学品污染环境防治办法（2005）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "废弃电器电子产品回收处理管理条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "废弃电器电子产品处理资格许可管理办法（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "建设项目水资源论证管理办法（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "建设项目环境保护管理条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "建设项目环境影响登记表备案管理办法（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "建设项目环境影响评价分类管理名录（2021年版）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "开展林木转基因工程活动审批管理办法（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "房产测绘管理办法（2000）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "房地产估价机构管理办法（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "房地产开发企业资质管理规定（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "房地产经纪管理办法（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "执业兽医和乡村兽医管理办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "排污许可管理办法（2024）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "排污许可管理条例（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "探矿权采矿权转让管理办法（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "放射性同位素与射线装置安全和防护条例（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "放射性同位素与射线装置安全和防护管理办法（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "放射性同位素与射线装置安全许可管理办法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "放射性固体废物贮存和处置许可管理办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "放射性废物安全管理条例（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "放射性物品运输安全管理条例（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "放射性物品道路运输管理规定（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "新兽药研制管理办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "新化学物质环境管理登记办法（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "无人驾驶航空器飞行管理暂行条例（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "无公害农产品管理办法（2002）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "无证无照经营查处办法（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "机动车维修管理规定（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "机动车驾驶员培训管理规定（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "林木种子质量管理办法（2006）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "林木良种推广使用管理办法（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "森林和野生动物类型自然保护区管理办法（1985）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "森林病虫害防治条例（1989）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "森林采伐更新管理办法（2011）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "森林防火条例（2009）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "植物检疫条例实施细则(农业部分)（2007）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "植物检疫条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "水产养殖质量安全管理规定（2003）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "水利工程建设程序管理暂行规定（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "水利工程质量检测管理规定（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "水文监测环境和设施保护办法（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "水行政处罚实施办法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "水路旅客运输实名制管理规定（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "污染源自动监控管理办法（2005）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "污染源自动监控设施现场监督检查办法（2012）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "注册房地产估价师管理办法（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "消耗臭氧层物质管理条例（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "消耗臭氧层物质进出口管理办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "渔业捕捞许可管理规定（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "渔业航标管理办法（2008）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "港口危险货物安全管理规定（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "港口和船舶岸电管理办法（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "港口大型机械防阵风防台风管理规定（2003）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "港口经营管理规定（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "港口规划管理规定（2007）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "游艇安全管理规定（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "煤矸石综合利用管理办法（2014年修订版）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "物业管理条例（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "环境保护主管部门实施按日连续处罚办法（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "环境保护主管部门实施查封、扣押办法（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "环境保护主管部门实施限制生产、停产整治办法（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "环境保护行政执法与刑事司法衔接工作办法（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "生产建设项目水土保持方案管理办法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "生态环境标准管理办法（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "生态环境行政处罚办法（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "生活垃圾焚烧发电厂自动监测数据应用管理规定（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "生猪屠宰管理条例（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "电子废物污染环境防治管理办法（2007）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "畜禽规模养殖污染防治条例（2013）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "病原微生物实验室生物安全环境管理办法（2006）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "病原微生物实验室生物安全管理条例（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "矿产资源勘查区块登记管理办法（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "矿产资源开采登记管理办法（2014）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "矿产资源登记统计管理办法（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "矿产资源监督管理暂行办法（1987）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "矿产资源补偿费征收管理规定（1997）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "矿山地质环境保护规定（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "碳排放权交易管理办法（试行）（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "突发环境事件应急管理办法（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "粉煤灰综合利用管理办法（2013）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "网络预约出租汽车经营服务管理暂行办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "罚款决定与罚款收缴分离实施办法（1997）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "老旧运输船舶管理规定（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "联合收割机跨区作业管理办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "肥料登记管理办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "自然资源听证规定（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "自然资源执法监督规定（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "自然资源行政处罚办法（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "航道通航条件影响评价审核管理办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "船舶引航管理规定（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "船舶检验管理规定（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "船舶载运危险货物安全监督管理规定（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "艺术品经营管理办法（2015）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "营业性演出管理条例（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "蚕种管理办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "行政执法机关移送涉嫌犯罪案件的规定（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "超限运输车辆行驶公路管理规定（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "近岸海域环境功能区管理办法（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "进出口环保用微生物菌剂环境安全管理办法（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "退耕还林条例（2016）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "通航建筑物运行管理办法（2019）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "道路危险货物运输管理规定（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "道路旅客运输及客运站管理规定（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "道路货物运输及站场管理规定（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "道路运输从业人员管理规定（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "道路运输车辆动态监督管理办法（2022）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "道路运输车辆技术管理规定（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "重大动物疫情应急条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "重点管控新污染物清单（2023年版）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "长江水生生物保护管理规定（2021）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "长江河道采砂管理条例实施办法（2024）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "长江河道采砂管理条例（2023）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "防止拆船污染环境管理条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "防治海洋工程建设项目污染损害海洋环境管理条例（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "防治船舶污染海洋环境管理条例（2018）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "非主要农作物品种登记办法（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "音像制品管理条例（2020）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  },
+  {
+    "stem": "饮用水水源保护区污染防治管理规定（2010）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": true,
+    "has_doc": false
+  },
+  {
+    "stem": "饲料和饲料添加剂管理条例（2017）",
+    "ext": ".docx",
+    "has_docx": true,
+    "has_pdf": false,
+    "has_doc": false
+  }
+]

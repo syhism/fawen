@@ -1,0 +1,15 @@
+# Environment (contains API keys)
+.env
+
+# Build artifacts
+bin/
+*.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Coverage
+coverage.out
+coverage.html

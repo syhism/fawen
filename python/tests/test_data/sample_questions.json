@@ -1,0 +1,122 @@
+[
+  {
+    "question": "上海养狗要办什么证？",
+    "expected_topic": "城市管理",
+    "expected_level": "市级",
+    "min_keywords": ["养犬", "登记", "证"]
+  },
+  {
+    "question": "排放废气的企业需要什么许可？",
+    "expected_topic": "环境保护",
+    "expected_level": "国家级",
+    "min_keywords": ["排放", "许可"]
+  },
+  {
+    "question": "道路上摆摊设点合法吗？",
+    "expected_topic": "交通管理",
+    "expected_level": null,
+    "min_keywords": ["道路", "摆摊"]
+  },
+  {
+    "question": "农民购买农机有补贴吗？",
+    "expected_topic": "农业",
+    "expected_level": null,
+    "min_keywords": ["农机", "补贴"]
+  },
+  {
+    "question": "食品过期如何处理？",
+    "expected_topic": "食品药品管理",
+    "expected_level": null,
+    "min_keywords": ["食品", "过期"]
+  },
+  {
+    "question": "小区物业费标准怎么定？",
+    "expected_topic": "物业管理",
+    "expected_level": null,
+    "min_keywords": ["物业", "费"]
+  },
+  {
+    "question": "房屋拆迁补偿标准是什么？",
+    "expected_topic": "房屋管理",
+    "expected_level": null,
+    "min_keywords": ["拆迁", "补偿"]
+  },
+  {
+    "question": "垃圾分类有哪些要求？",
+    "expected_topic": "市容环境卫生管理",
+    "expected_level": null,
+    "min_keywords": ["垃圾", "分类"]
+  },
+  {
+    "question": "耕地能否用于建设？",
+    "expected_topic": "土地管理",
+    "expected_level": "国家级",
+    "min_keywords": ["耕地", "建设"]
+  },
+  {
+    "question": "文化经营许可怎么办理？",
+    "expected_topic": "文化市场管理",
+    "expected_level": null,
+    "min_keywords": ["文化", "经营", "许可"]
+  },
+  {
+    "question": "森林公园内能砍树吗？",
+    "expected_topic": "林业管理",
+    "expected_level": null,
+    "min_keywords": ["森林", "砍树", "砍伐"]
+  },
+  {
+    "question": "水资源取水需要什么手续？",
+    "expected_topic": "水务管理",
+    "expected_level": null,
+    "min_keywords": ["取水", "水资源"]
+  },
+  {
+    "question": "城市燃气管道如何保护？",
+    "expected_topic": "市政工程",
+    "expected_level": null,
+    "min_keywords": ["燃气", "管道"]
+  },
+  {
+    "question": "地下车库能改造成仓库吗？",
+    "expected_topic": "地下空间安全管理",
+    "expected_level": null,
+    "min_keywords": ["地下车库", "车库"]
+  },
+  {
+    "question": "在公园破坏绿化怎么处罚？",
+    "expected_topic": "绿化管理",
+    "expected_level": null,
+    "min_keywords": ["绿化", "破坏", "处罚"]
+  },
+  {
+    "question": "室外空调机安装有什么规定？",
+    "expected_topic": "空调设备安装使用管理",
+    "expected_level": null,
+    "min_keywords": ["空调", "室外机"]
+  },
+  {
+    "question": "行政复议申请流程是什么？",
+    "expected_topic": "行政执法与监督",
+    "expected_level": "国家级",
+    "min_keywords": ["行政复议", "复议"]
+  },
+  {
+    "question": "xyzabc123不存在的词汇",
+    "expected_topic": null,
+    "expected_level": null,
+    "min_keywords": []
+  },
+  {
+    "question": "什么是企业注册登记制度？",
+    "expected_topic": "市场监管",
+    "expected_level": null,
+    "min_keywords": ["注册", "登记", "企业"]
+  },
+  {
+    "question": "建筑施工噪声扰民怎么投诉？",
+    "expected_topic": "城乡规划管理",
+    "expected_level": null,
+    "min_keywords": ["建筑", "施工", "噪声", "投诉"]
+  }
+]
